@@ -1,0 +1,55 @@
+.asset-card {
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgb(15 23 42 / 0.08);
+}
+
+.asset-card__media {
+  display: grid;
+  min-height: 160px;
+  place-items: center;
+  background: #e0f2fe;
+}
+
+.asset-card__media img {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+}
+
+.asset-card__body {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 14px;
+}
+
+.asset-card__badge {
+  width: 40px;
+  height: 40px;
+}
+
+.asset-card h2 {
+  margin: 0 0 4px;
+  color: #111827;
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.asset-card p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.asset-card code {
+  color: #0f766e;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    monospace;
+  font-size: 11px;
+}

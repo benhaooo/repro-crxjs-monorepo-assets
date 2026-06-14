@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "CRXJS Monorepo Asset Repro",
+  "description": "Minimal CRXJS app importing a workspace package component that imports image assets.",
+  "version": "0.0.1",
+  "action": {
+    "default_title": "Asset Repro",
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://example.com/*"],
+      "js": ["src/content.tsx"]
+    }
+  ]
+}

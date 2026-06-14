@@ -1,0 +1,16 @@
+{
+  "name": "@repro/extension",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@repro/shared-assets": "workspace:*",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  }
+}
